@@ -1,70 +1,72 @@
-<h1 align="center">Hi 👋, I'm Dhia Eddine Said</h1>
-<h3 align="center">Telecommunications engineering student with a cybersecurity background · Low-level programming enthusiast · CTF player</h3>
+<div align="center">
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dhiasaid" alt="dhiasaid" />
-  </a>
-</p>
+# Dhia Eddine Said
 
-- 🔭 I'm currently **developing my skills**
-- 🌱 I'm currently learning **Cyber Threat Intelligence** 
-- 👨‍💻 All of my projects are available on [my portfolio](https://dhiasaid.netlify.app/)
-- 📝 I regularly write articles on [Medium](https://medium.com/@dhiasaid337)
-- 📫 How to reach me: **dhiasaid728@gmail.com**
-- ⚡ Fun fact: **Ich liebe Rammstein**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=E5484D&center=true&vCenter=true&width=520&lines=Telecom+engineering+student;Cybersecurity+background;Low-level+programming+enthusiast;CTF+player" alt="Telecom engineering student, cybersecurity background, low-level programming enthusiast, CTF player" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dhia-eddine-said" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhia-eddine-said" height="30" width="40" /></a>
-<a href="https://fb.com/dhiaesaid4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="dhiaesaid4" height="30" width="40" /></a>
-<a href="https://instagram.com/dhiaesaid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dhiaesaid" height="30" width="40" /></a>
-<a href="https://medium.com/dhiasaid337" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="dhiasaid337" height="30" width="40" /></a>
-<a href="https://discord.gg/SigmA4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="SigmA4" height="30" width="40" /></a>
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a>
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a>
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a>
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/></a>
-<a href="https://www.elastic.co" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/></a>
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-<a href="https://grafana.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/></a>
-<a href="https://www.gtk.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" alt="gtk" width="40" height="40"/></a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/></a>
-<a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/></a>
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-<a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-<a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/></a>
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/></a>
-<a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://www.qt.io/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/></a>
-<a href="https://sass-lang.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/></a>
-<a href="https://www.selenium.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=netlify&logoColor=E5484D)](https://dhiasaid.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge)](https://linkedin.com/in/dhia-eddine-said)
+[![Medium](https://img.shields.io/badge/Medium-161616?style=for-the-badge&logo=medium&logoColor=E5484D)](https://medium.com/@dhiasaid337)
+[![Email](https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=E5484D)](mailto:dhiasaid728@gmail.com)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhiasaid&show_icons=true&locale=en" alt="dhiasaid" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhiasaid" alt="dhiasaid" />
-</p>
+---
+
+```console
+dhia@github:~$ whoami
+Telecommunications engineering student with a cybersecurity background
+
+dhia@github:~$ cat now.txt
+Learning      : Cyber Threat Intelligence
+Playing       : CTFs
+Tinkering     : low-level programming
+
+dhia@github:~$ cat fun_fact.txt
+Ich liebe Rammstein 🤘
+```
+
+## Toolbox
+
+**Security**
+
+![SIEM](https://img.shields.io/badge/SIEM-161616?style=flat-square)
+![EDR / XDR](https://img.shields.io/badge/EDR_%2F_XDR-161616?style=flat-square)
+![NDR](https://img.shields.io/badge/NDR-161616?style=flat-square)
+![SOAR](https://img.shields.io/badge/SOAR-161616?style=flat-square)
+![Forensics](https://img.shields.io/badge/Forensics-161616?style=flat-square)
+![Pentesting](https://img.shields.io/badge/Pentesting-161616?style=flat-square)
+![Elastic](https://img.shields.io/badge/Elastic_Stack-161616?style=flat-square&logo=elastic&logoColor=E5484D)
+![Kibana](https://img.shields.io/badge/Kibana-161616?style=flat-square&logo=kibana&logoColor=E5484D)
+
+**Low-level and scripting**
+
+![C](https://img.shields.io/badge/C-161616?style=flat-square&logo=c&logoColor=E5484D)
+![Python](https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=E5484D)
+![Bash](https://img.shields.io/badge/Bash-161616?style=flat-square&logo=gnubash&logoColor=E5484D)
+![Arduino](https://img.shields.io/badge/Arduino-161616?style=flat-square&logo=arduino&logoColor=E5484D)
+
+**Systems and networking**
+
+![Linux](https://img.shields.io/badge/Linux-161616?style=flat-square&logo=linux&logoColor=E5484D)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-161616?style=flat-square)
+![Cisco](https://img.shields.io/badge/Cisco-161616?style=flat-square&logo=cisco&logoColor=E5484D)
+![Docker](https://img.shields.io/badge/Docker-161616?style=flat-square&logo=docker&logoColor=E5484D)
+![Git](https://img.shields.io/badge/Git-161616?style=flat-square&logo=git&logoColor=E5484D)
+
+## Featured projects
+
+- **Open-source NDR.** Network detection and response built on open-source tools.
+- **Secure campus architecture.** A security-focused design for a campus network.
+
+More on [my portfolio](https://dhiasaid.netlify.app/).
+
+---
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=dhiasaid&theme=dark&hide_border=true&ring=E5484D&fire=E5484D&currStreakLabel=E5484D" alt="GitHub contribution streak for dhiasaid" />
+
+</div>
