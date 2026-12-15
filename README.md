@@ -46,7 +46,6 @@ Ich liebe Rammstein 🤘
 ![C](https://img.shields.io/badge/C-161616?style=flat-square&logo=c&logoColor=E5484D)
 ![Python](https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=E5484D)
 ![Bash](https://img.shields.io/badge/Bash-161616?style=flat-square&logo=gnubash&logoColor=E5484D)
-![Arduino](https://img.shields.io/badge/Arduino-161616?style=flat-square&logo=arduino&logoColor=E5484D)
 
 **Systems and networking**
 
